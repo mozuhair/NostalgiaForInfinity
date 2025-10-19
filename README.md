@@ -109,7 +109,7 @@ Example_Test_Account_binance_futures-NostalgiaForInfinityX5  | 2024-11-25 23:30:
 Example_Test_Account_binance_futures-NostalgiaForInfinityX5  | 2024-11-25 23:30:28,017 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using order_time_in_force: {'entry': 'GTC', 'exit': 'GTC'}
 Example_Test_Account_binance_futures-NostalgiaForInfinityX5  | 2024-11-25 23:30:28,018 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using stake_currency: USDT
 Example_Test_Account_binance_futures-NostalgiaForInfinityX5  | 2024-11-25 23:30:28,018 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using stake_amount: unlimited
-Example_Test_Account_binance_futures-NostalgiaForInfinityX5  | 2024-11-25 23:30:28,018 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using startup_candle_count: 800
+Example_Test_Account_binance_futures-NostalgiaForInfinityX5  | 2024-11-25 23:30:28,018 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using startup_candle_count: 300
 Example_Test_Account_binance_futures-NostalgiaForInfinityX5  | 2024-11-25 23:30:28,018 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using unfilledtimeout: {'entry': 20, 'exit': 20, 'exit_timeout_count': 0, 'unit': 'minutes'}
 Example_Test_Account_binance_futures-NostalgiaForInfinityX5  | 2024-11-25 23:30:28,018 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using use_exit_signal: True
 Example_Test_Account_binance_futures-NostalgiaForInfinityX5  | 2024-11-25 23:30:28,018 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using exit_profit_only: False
